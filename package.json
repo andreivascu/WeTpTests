@@ -9,7 +9,7 @@
     "watch": "ng build --watch --configuration development",
     "test": "jest --verbose",
     "test:coverage": "jest --coverage",
-    "test:watch": "jest --watch",
+    "test:watch": "jest --watchAll",
     "cypress": "cypress open",
     "cypress:run": "cypress run"
   },
